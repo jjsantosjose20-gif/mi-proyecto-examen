@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolivia Fitness Oficial | Suplementación Deportiva, Combos e Indumentaria</title>
+  
+  <meta name="description" content="Tienda oficial de suplementación deportiva de alto rendimiento en Bolivia. Proteínas, Creatinas Creapure, Pre-entrenos, Combos Oficiales e Indumentaria. Envíos express en Santa Cruz y todo el país.">
+  <meta name="theme-color" content="#070709">
+
+  <!-- Google Fonts: Montserrat (900/800/700) & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:ital,wght@0,700;0,800;0,900;1,800&display=swap" rel="stylesheet">
+
+  <!-- Estilos Principales -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER FIJO (NAVBAR)
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      
+      <!-- Logotipo Oficial -->
+      <a href="#inicio" class="header-logo" aria-label="Bolivia Fitness Oficial">
+        <img src="assets/images/logo.png" alt="Bolivia Fitness Logo" class="header-logo-img">
+        <div class="header-logo-text">
+          <span class="logo-name-brand">BOLIVIA <span class="logo-name-red">FITNESS</span></span>
+          <span class="logo-tagline">OFICIAL</span>
+        </div>
+      </a>
+
+      <!-- Menú Central -->
+      <nav class="nav-menu">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#seccion-suplementos" class="nav-link">Suplementos</a>
+        <a href="#seccion-combos" class="nav-link">Combos Oficiales</a>
+        <a href="#seccion-merch" class="nav-link">Merchandising</a>
+        <a href="#seccion-asesor" class="nav-link">Asesoría (Test)</a>
+        <a href="#seccion-mayoristas" class="nav-link highlight">Mayoristas Santa Cruz</a>
+      </nav>
+
+      <!-- Utilidades de la Derecha -->
+      <div class="header-actions">
+        <!-- Buscador Predictivo -->
+        <button class="action-btn search-open-trigger" title="Buscar productos" aria-label="Buscar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </button>
+
+        <!-- Cuenta Atleta -->
+        <button class="action-btn user-account-trigger" onclick="document.getElementById('userAccountModal').classList.add('active')" title="Mi Cuenta" aria-label="Cuenta">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </button>
+
+        <!-- Carrito Slide-Over -->
+        <button class="action-btn cart-open-trigger" title="Ver Carrito" aria-label="Carrito de compras">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+          <span class="action-badge cart-count-badge" style="display: none;">0</span>
+        </button>
+
+        <!-- Botón Menú Mobile -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir Menú">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Menú Drawer Mobile -->
+  <div id="mobileNavDrawer" style="display: none; position: fixed; inset: 74px 0 0 0; background: rgba(7, 7, 9, 0.98); backdrop-filter: blur(20px); z-index: 99; padding: 2rem 1.5rem; flex-direction: column; gap: 1.5rem;">
+    <a href="#inicio" class="nav-link" style="font-size: 1.1rem;">Inicio</a>
+    <a href="#seccion-suplementos" class="nav-link" style="font-size: 1.1rem;">Suplementos</a>
+    <a href="#seccion-combos" class="nav-link" style="font-size: 1.1rem;">Combos Oficiales</a>
+    <a href="#seccion-merch" class="nav-link" style="font-size: 1.1rem;">Merchandising</a>
+    <a href="#seccion-asesor" class="nav-link" style="font-size: 1.1rem;">Asesoría (Test)</a>
+    <a href="#seccion-mayoristas" class="nav-link highlight" style="font-size: 1.1rem; color: var(--brand-red-bright);">Mayoristas Santa Cruz</a>
+    <div style="margin-top: auto; padding-top: 1.5rem; border-top: 1px solid var(--border-glass);">
+      <button class="btn-primary" style="width: 100%;" onclick="store.openCart(); document.getElementById('mobileNavDrawer').classList.remove('active');">
+        Ver Carrito (<span class="cart-count-badge">0</span>)
+      </button>
+    </div>
+  </div>
+
+  <main id="inicio">
+
+    <!-- ==========================================================================
+         SECCIÓN 1 — HERO BANNER (Inspirado en la imagen de referencia atlética)
+         ========================================================================== -->
+    <section class="hero-section">
+      <!-- Fondo atmosférico limpio con iluminación deportiva tenue (sin gráficos obstructivos) -->
+      <div class="hero-bg-media"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          
+          <!-- Badge Oficial -->
+          <div class="hero-badge-pill">
+            <span class="pill-indicator-dot"></span>
+            100% Suplementación Original Certificada
+          </div>
+
+          <!-- Titular H1 de Máximo Contraste y Claridad -->
+          <h1 class="hero-title">
+            POTENCIA TU <span class="text-highlight">RENDIMIENTO</span> AL MÁXIMO NIVEL
+          </h1>
+
+          <!-- Subtítulo Limpio y Legible -->
+          <p class="hero-subtitle">
+            Suplementación deportiva garantizada, combos oficiales e indumentaria en Bolivia. Despacho express en Santa Cruz y envíos seguros a los 9 departamentos.
+          </p>
+
+          <!-- Dos Botones CTA -->
+          <div class="hero-cta-group">
+            <a href="#seccion-suplementos" class="btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+              Explorar Suplementos
+            </a>
+            <a href="#seccion-mayoristas" class="btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              Mayoristas Santa Cruz
+            </a>
+          </div>
+
+          <!-- Píldoras de Confianza Ordenadas -->
+          <div class="hero-floating-pills">
+            <div class="pill-indicator">
+              <span class="pill-indicator-dot"></span>
+              <span>Santa Cruz: Despacho 2-4 hrs</span>
+            </div>
+            <div class="pill-indicator">
+              <span class="pill-indicator-dot"></span>
+              <span>QR Simple Interoperable</span>
+            </div>
+            <div class="pill-indicator">
+              <span class="pill-indicator-dot"></span>
+              <span>+18.500 Atletas en Bolivia</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- High-Performance Athletic Training Video Showcase (Right Card) -->
+        <div class="hero-showcase">
+          <div class="hero-video-card">
+            
+            <!-- Video Screen Viewport -->
+            <div class="hero-video-screen" id="heroVideoScreen">
+              <!-- Video Element with High-Performance Athlete Training -->
+              <video 
+                id="heroVideo" 
+                class="hero-video-element" 
+                autoplay 
+                loop 
+                muted 
+                playsinline 
+                poster="assets/images/video_poster.svg"
+                title="Entrenamiento de Alto Rendimiento - Bolivia Fitness"
+              >
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-athlete-working-out-with-heavy-ropes-in-the-gym-40112-large.mp4" type="video/mp4">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-man-working-out-doing-bicep-curls-40116-large.mp4" type="video/mp4">
+                <!-- Fallback Image if video source cannot load in local offline mode -->
+                <img src="assets/images/video_poster.svg" alt="Atleta de Alto Rendimiento Bolivia Fitness">
+              </video>
+
+              <!-- Cinematic Vignette Overlay -->
+              <div class="video-overlay-gradient"></div>
+
+              <!-- Top Telemetry HUD -->
+              <div class="video-top-hud">
+                <div class="hud-pill red-live">
+                  <span class="hud-live-dot"></span>
+                  <span>EN VIVO • SPOT 4K</span>
+                </div>
+                <div class="hud-pill">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#E61919" stroke-width="2.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                  <span>174 BPM</span>
+                </div>
+              </div>
+
+              <!-- Center Big Glowing Play / Pause Button -->
+              <button class="hero-video-play-btn" id="heroVideoPlayBtn" aria-label="Reproducir o Pausar Video" title="Reproducir / Pausar">
+                <svg id="playIconSvg" width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+              </button>
+
+              <!-- Bottom Telemetry HUD -->
+              <div class="video-bottom-hud">
+                <div class="hud-pill glass">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FF4D4D" stroke-width="2.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                  <span>PRE-ENTRENO NITROX</span>
+                </div>
+                <button class="hud-sound-btn" id="heroSoundBtn" aria-label="Activar Sonido" title="Activar/Desactivar Sonido">
+                  <svg id="soundIconSvg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+                </button>
+              </div>
+
+              <!-- Video Timeline Track -->
+              <div class="video-timeline-track">
+                <div class="video-timeline-fill" id="heroVideoProgress"></div>
+              </div>
+            </div>
+
+            <!-- Video Card Info & Conversion CTA -->
+            <div class="hero-video-card-footer">
+              <div>
+                <h3 class="hero-video-title">ENTRENAMIENTO AL FALLO & SUPLEMENTACIÓN REAL</h3>
+                <p class="hero-video-sub">Spot oficial de alto rendimiento • Santa Cruz de la Sierra</p>
+              </div>
+
+              <button class="btn-primary" id="openCinemaModalBtn" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 18px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                <span>Ver Spot Oficial (Cinema 4K)</span>
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECCIÓN 2 — ENCUESTA INTERACTIVA ("ASESOR FITNESS EXPRESS")
+         ========================================================================== -->
+    <section id="seccion-asesor" class="quiz-section">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="section-tag">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+            TEST DE 30 SEGUNDOS
+          </div>
+          <h2 class="section-title">ASESOR FITNESS EXPRESS</h2>
+          <p class="section-desc">
+            Responde 3 preguntas breves y nuestro algoritmo te recomendará la suplementación o Combo Oficial exacto para tus metas fisiológicas.
+          </p>
+        </div>
+
+        <div class="quiz-container">
+          
+          <!-- Barra de Progreso Roja -->
+          <div class="quiz-progress-bar-wrap">
+            <div class="quiz-progress-meta">
+              <span id="quizStepLabel">PASO 1 DE 3</span>
+              <span id="quizPercentLabel" style="color: var(--brand-red-bright);">33%</span>
+            </div>
+            <div class="quiz-progress-track">
+              <div class="quiz-progress-fill" id="quizProgressFill"></div>
+            </div>
+          </div>
+
+          <!-- PASO 1: OBJETIVO -->
+          <div class="quiz-step-panel active" id="quizStep1">
+            <h3 class="quiz-step-question">¿Cuál es tu objetivo principal en el gimnasio?</h3>
+            <p class="quiz-step-helper">Selecciona la meta que deseas alcanzar en las próximas semanas</p>
+
+            <div class="quiz-options-grid cols-2">
+              <div class="quiz-option-card" data-step="1" data-value="hipertrofia">
+                <div class="quiz-option-icon">💪</div>
+                <div class="quiz-option-title">Ganar Masa Muscular y Fuerza</div>
+                <div class="quiz-option-desc">Aumento de tamaño muscular, hipertrofia sostenida y superación de pesos en tus series.</div>
+              </div>
+
+              <div class="quiz-option-card" data-step="1" data-value="definicion">
+                <div class="quiz-option-icon">🔥</div>
+                <div class="quiz-option-title">Bajar Grasa y Definir</div>
+                <div class="quiz-option-desc">Eliminar grasa rebelde, recortar porcentaje adiposo y resaltar cortes y vascularidad.</div>
+              </div>
+
+              <div class="quiz-option-card" data-step="1" data-value="rendimiento">
+                <div class="quiz-option-icon">⚡</div>
+                <div class="quiz-option-title">Más Energía y Rendimiento</div>
+                <div class="quiz-option-desc">Potencia explosiva, congestión muscular intensa y evitar la fatiga prematura.</div>
+              </div>
+
+              <div class="quiz-option-card" data-step="1" data-value="recuperacion">
+                <div class="quiz-option-icon">🛡️</div>
+                <div class="quiz-option-title">Recuperación Diaria</div>
+                <div class="quiz-option-desc">Reparar microlesiones miofibrilares y no sentir agujetas ni agotamiento al despertar.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PASO 2: NIVEL -->
+          <div class="quiz-step-panel" id="quizStep2">
+            <h3 class="quiz-step-question">¿Cuál es tu nivel de entrenamiento actual?</h3>
+            <p class="quiz-step-helper">Esto nos permite calibrar la concentración y dosificación recomendada</p>
+
+            <div class="quiz-options-grid cols-3">
+              <div class="quiz-option-card" data-step="2" data-value="principiante">
+                <div class="quiz-option-icon">🌱</div>
+                <div class="quiz-option-title">Principiante</div>
+                <div class="quiz-option-desc">Menos de 6 meses entrenando o retomando la actividad física regular.</div>
+              </div>
+
+              <div class="quiz-option-card" data-step="2" data-value="intermedio">
+                <div class="quiz-option-icon">🏋️</div>
+                <div class="quiz-option-title">Intermedio</div>
+                <div class="quiz-option-desc">De 6 meses a 2 años con constancia y técnica de levantamiento establecida.</div>
+              </div>
+
+              <div class="quiz-option-card" data-step="2" data-value="avanzado">
+                <div class="quiz-option-icon">🏆</div>
+                <div class="quiz-option-title">Avanzado / Atleta</div>
+                <div class="quiz-option-desc">Más de 2 años entrenando a alta intensidad o compitiendo en disciplinas deportivas.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PASO 3: ESTIMULANTES -->
+          <div class="quiz-step-panel" id="quizStep3">
+            <h3 class="quiz-step-question">¿Cuál es tu tolerancia a los estimulantes (Cafeína)?</h3>
+            <p class="quiz-step-helper">Importante para adaptar tu plan a tu horario de descanso nocturno</p>
+
+            <div class="quiz-options-grid cols-2">
+              <div class="quiz-option-card" data-step="3" data-value="alta">
+                <div class="quiz-option-icon">☀️</div>
+                <div class="quiz-option-title">Alta (Entrenamiento de Día)</div>
+                <div class="quiz-option-desc">Tolerancia normal o alta a la cafeína. Entreno de mañana o tarde y busco máxima energía explosiva.</div>
+              </div>
+
+              <div class="quiz-option-card" data-step="3" data-value="baja">
+                <div class="quiz-option-icon">🌙</div>
+                <div class="quiz-option-title">Baja o Sin Cafeína (Noche)</div>
+                <div class="quiz-option-desc">Entreno después de las 19:00 o soy sensible a los estimulantes. Priorizo bombeo y conciliar el sueño.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TARJETA DE RESULTADO PERSONALIZADO -->
+          <div class="quiz-result-box" id="quizResultBox" style="display: none;">
+            <div class="quiz-result-header">
+              <span class="badge-tag" id="quizResultBadge">RECOMENDACIÓN PERSONALIZADA</span>
+              <span style="color: var(--text-dim); font-size: 0.85rem;">Basado en tu perfil metabólico</span>
+            </div>
+
+            <div class="quiz-result-content">
+              <img src="assets/images/combo_volumen.png" alt="Suplemento recomendado" class="quiz-result-img" id="quizResultImg">
+
+              <div>
+                <h3 id="quizResultTitle" style="font-size: 1.45rem; margin-bottom: 0.35rem;">PACK RECOMENDADO</h3>
+                <p id="quizResultSub" style="color: var(--text-dim); font-size: 0.88rem; margin-bottom: 0.85rem;"></p>
+                
+                <p id="quizResultRationale" style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.55; margin-bottom: 1.25rem;"></p>
+
+                <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
+                  <div id="quizResultPrice" style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 900; color: var(--brand-red-bright);"></div>
+                  
+                  <div style="display: flex; gap: 0.75rem;">
+                    <button class="btn-primary" id="quizAddPackBtn">
+                      + Añadir Pack al Carrito
+                    </button>
+                    <button class="btn-secondary" id="quizResetBtn">
+                      Repetir Test
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECCIÓN 3 — COMBOS OFICIALES BOLIVIA FITNESS
+         ========================================================================== -->
+    <section id="seccion-combos" class="combos-section">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="section-tag">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            MÁXIMO AHORRO & RESULTADOS
+          </div>
+          <h2 class="section-title">COMBOS OFICIALES BOLIVIA FITNESS</h2>
+          <p class="section-desc">
+            Packs formulados por atletas profesionales. Llévate el combo completo con regalos oficiales (shakers, indumentaria) y descuentos directos en Bs.
+          </p>
+        </div>
+
+        <div class="combos-grid" id="combosGrid">
+          <!-- Renderizado dinámicamente desde js/app.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECCIÓN 4 — CATÁLOGO DE SUPLEMENTOS (FILTROS Y FICHAS CON BENEFICIOS)
+         ========================================================================== -->
+    <section id="seccion-suplementos" class="catalog-section">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="section-tag">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+            CATÁLOGO CIENTÍFICO CERTIFICADO
+          </div>
+          <h2 class="section-title">SUPLEMENTACIÓN INDIVIDUAL</h2>
+          <p class="section-desc">
+            Materia prima de grado farmacéutico, sellos de pureza garantizados y tablas nutricionales completas.
+          </p>
+        </div>
+
+        <!-- Pestañas de Filtro Rápido (Pill Style) -->
+        <div class="filter-tabs-wrapper">
+          <button class="filter-tab active" data-filter="todos">Todos</button>
+          <button class="filter-tab" data-filter="proteinas">Proteínas</button>
+          <button class="filter-tab" data-filter="creatinas">Creatinas</button>
+          <button class="filter-tab" data-filter="preentrenos">Pre-entrenos</button>
+          <button class="filter-tab" data-filter="quemadores">Quemadores de Grasa</button>
+        </div>
+
+        <!-- Grid de Suplementos -->
+        <div class="products-grid" id="catalogProductsGrid">
+          <!-- Renderizado dinámicamente desde js/app.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECCIÓN 5 — MERCHANDISING OFICIAL ("VISTE LA MARCA")
+         ========================================================================== -->
+    <section id="seccion-merch" class="merch-section">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="section-tag">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"></path></svg>
+            VISTE LA MARCA OFICIAL
+          </div>
+          <h2 class="section-title">POLERAS, GORRAS & SHAKERS BF</h2>
+          <p class="section-desc">
+            Equipamiento oficial de nuestra escuadra: Polera Dry-Fit athletic cut, Gorra Snapback Pro bordada en 3D y Shaker de 700ml con batidor de acero quirúrgico.
+          </p>
+        </div>
+
+        <div class="merch-grid" id="merchGrid">
+          <!-- Renderizado dinámicamente desde js/app.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECCIÓN 6 — CANAL EXCLUSIVO MAYORISTAS (SANTA CRUZ, BOLIVIA)
+         ========================================================================== -->
+    <section id="seccion-mayoristas" class="wholesale-section">
+      <div class="container">
+
+        <div class="wholesale-layout">
+          
+          <!-- Información Comercial -->
+          <div>
+            <div class="wholesale-badge-glow">
+              <span style="color: var(--brand-red-bright); font-size: 1.1rem;">★</span>
+              DISTRIBUIDORES Y GIMNASIOS — EXCLUSIVO SANTA CRUZ, BOLIVIA
+            </div>
+
+            <h2 style="font-size: 2.4rem; line-height: 1.15; margin-bottom: 1.25rem;">
+              HAZ CRECER TU TIENDA O GIMNASIO CON <span style="color: var(--brand-red-bright);">PRECIOS DIRECTOS DE FÁBRICA</span>
+            </h2>
+
+            <p style="color: var(--text-muted); font-size: 1.05rem; line-height: 1.6; margin-bottom: 2rem;">
+              Somos los proveedores principales de los gimnasios y tiendas fitness más prestigiosos de Santa Cruz de la Sierra y sus provincias. Disfruta de márgenes de ganancia de hasta 38%, entrega inmediata y soporte publicitario para tu negocio.
+            </p>
+
+            <div class="wholesale-perks-list">
+              <div class="wholesale-perk-card">
+                <div class="wholesale-perk-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </div>
+                <h4 class="wholesale-perk-title">Precios Preferenciales B2B</h4>
+                <p class="wholesale-perk-desc">Escala de precios por volumen con descuentos de hasta el 40% sobre el precio de lista.</p>
+              </div>
+
+              <div class="wholesale-perk-card">
+                <div class="wholesale-perk-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                </div>
+                <h4 class="wholesale-perk-title">Despacho Exprés en Santa Cruz</h4>
+                <p class="wholesale-perk-desc">Camionetas de reparto para entregas el mismo día del 1er al 8vo anillo o retiro en Parque Industrial.</p>
+              </div>
+
+              <div class="wholesale-perk-card">
+                <div class="wholesale-perk-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                </div>
+                <h4 class="wholesale-perk-title">Cobertura a Provincias</h4>
+                <p class="wholesale-perk-desc">Despacho diario a Montero, Warnes, Mineros, Portachuelo, Camiri y San Ignacio de Velasco.</p>
+              </div>
+
+              <div class="wholesale-perk-card">
+                <div class="wholesale-perk-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                </div>
+                <h4 class="wholesale-perk-title">Factura Legal & Registro</h4>
+                <p class="wholesale-perk-desc">Todos los lotes con registro de importación y factura oficial con crédito fiscal.</p>
+              </div>
+            </div>
+
+            <!-- WhatsApp Direct B2B button -->
+            <div style="margin-top: 2rem;">
+              <a href="https://wa.me/59178541234?text=Hola%20Bolivia%20Fitness!%20Tengo%20un%20gimnasio/tienda%20en%20Santa%20Cruz%20y%20deseo%20comprar%20al%20por%20mayor." target="_blank" class="btn-primary" style="padding: 1rem 2rem;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                Contactar Asesor B2B Santa Cruz por WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Formulario de Registro para Mayoristas Cruceños -->
+          <div class="wholesale-form-card">
+            <h3 style="font-size: 1.45rem; margin-bottom: 0.35rem;">REGISTRO DE DISTRIBUIDOR</h3>
+            <p style="color: var(--text-dim); font-size: 0.85rem; margin-bottom: 1.5rem;">
+              Completa el formulario para habilitar tu cuenta mayorista y recibir la lista de precios oficial en PDF.
+            </p>
+
+            <form id="wholesaleForm">
+              <div class="form-group">
+                <label class="form-label">Nombre Completo *</label>
+                <input type="text" id="wsName" class="form-control" placeholder="Ej. Carlos Banzer" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Nombre de Tienda o Gimnasio *</label>
+                <input type="text" id="wsBusiness" class="form-control" placeholder="Ej. Iron Gym Equipetrol / Suplementos SCZ" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Zona / Anillo o Provincia en Santa Cruz *</label>
+                <select id="wsLocation" class="form-control" required>
+                  <option value="Santa Cruz: 1er al 4to Anillo (Equipetrol / Centro / Norte)">Santa Cruz: 1er al 4to Anillo (Equipetrol / Centro / Norte)</option>
+                  <option value="Santa Cruz: 5to al 8vo Anillo (Plan 3000 / Pampa / Santos Dumont)">Santa Cruz: 5to al 8vo Anillo (Plan 3000 / Pampa / Santos Dumont)</option>
+                  <option value="Santa Cruz: Doble Vía La Guardia / El Torno">Santa Cruz: Doble Vía La Guardia / El Torno</option>
+                  <option value="Provincia: Warnes / Montero / Mineros">Provincia: Warnes / Montero / Mineros</option>
+                  <option value="Provincia: Camiri / Cordillera">Provincia: Camiri / Cordillera</option>
+                  <option value="Provincia: San Ignacio de Velasco / Chiquitania">Provincia: San Ignacio de Velasco / Chiquitania</option>
+                  <option value="Retiro en Almacén Parque Industrial (Santa Cruz)">Retiro directo en Almacén Parque Industrial</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">WhatsApp de Contacto *</label>
+                <input type="tel" id="wsPhone" class="form-control" placeholder="Ej. 78541234" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Volumen Estimado de Compra *</label>
+                <select id="wsVolume" class="form-control">
+                  <option value="Bs. 1.500 a Bs. 3.500 (Pedido inicial para prueba)">Bs. 1.500 a Bs. 3.500 (Pedido inicial de prueba)</option>
+                  <option value="Bs. 3.500 a Bs. 8.000 (Gimnasio mediano / Tienda)">Bs. 3.500 a Bs. 8.000 (Gimnasio mediano / Tienda)</option>
+                  <option value="Más de Bs. 8.000 (Distribuidor regional / Cadena)">Más de Bs. 8.000 (Distribuidor regional / Cadena)</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn-primary" style="width: 100%; padding: 0.95rem;">
+                Enviar Solicitud Mayorista
+              </button>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECCIÓN 7 — CHECKOUT, LOGÍSTICA DE TARIFAS Y PASARELA DE PAGOS
+         (QR Simple Interoperable Bolivia & Tarjetas)
+         ========================================================================== -->
+    <section id="seccion-checkout" class="checkout-section">
+      <div class="container">
+
+        <div class="section-header">
+          <div class="section-tag">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+            PASARELA SEGURA BOLIVIA
+          </div>
+          <h2 class="section-title">FINALIZAR PEDIDO & LOGÍSTICA</h2>
+          <p class="section-desc">
+            Cálculo dinámico de tarifas de envío según tu ubicación en Santa Cruz o el resto de Bolivia. Paga al instante con QR Simple o Tarjeta Visa / Mastercard.
+          </p>
+        </div>
+
+        <div class="checkout-grid">
+          
+          <!-- Columna Izquierda: Datos del Atleta y Logística -->
+          <div>
+            <div class="checkout-box" style="margin-bottom: 2rem;">
+              <h3 class="checkout-step-title">
+                <span class="checkout-step-num">1</span>
+                Datos de Entrega y Facturación
+              </h3>
+
+              <!-- Modalidad de Compra (Minorista vs Mayorista Santa Cruz) -->
+              <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; background: rgba(255,255,255,0.03); padding: 0.75rem; border-radius: var(--radius-md); border: 1px solid var(--border-glass);">
+                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; color: var(--text-pure); font-size: 0.9rem;">
+                  <input type="radio" name="clientType" value="retail" checked>
+                  <strong>Atleta / Minorista</strong>
+                </label>
+                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; color: var(--brand-red-bright); font-size: 0.9rem;">
+                  <input type="radio" name="clientType" value="wholesale">
+                  <strong>Mayorista (Exclusivo Santa Cruz)</strong>
+                </label>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                  <label class="form-label">Nombre y Apellidos *</label>
+                  <input type="text" class="form-control" placeholder="Ej. Sebastián Roca" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">WhatsApp para Coordinar *</label>
+                  <input type="tel" class="form-control" placeholder="Ej. 78541234" required>
+                </div>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                  <label class="form-label">CI o NIT (Para Factura)</label>
+                  <input type="text" class="form-control" placeholder="Ej. 8492019 SCZ">
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Correo Electrónico</label>
+                  <input type="email" class="form-control" placeholder="atleta@correo.com">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Dirección Exacta / Referencias de Entrega *</label>
+                <input type="text" class="form-control" placeholder="Ej. Av. San Martín, Calle 7 Oeste, Condominio El Bosque Dpto 4B" required>
+              </div>
+            </div>
+
+            <!-- Paso 2: Cálculo de Tarifas de Envío -->
+            <div class="checkout-box" style="margin-bottom: 2rem;">
+              <h3 class="checkout-step-title">
+                <span class="checkout-step-num">2</span>
+                Selecciona tu Zona de Envío & Tarifa
+              </h3>
+
+              <div class="shipping-options-list" id="shippingRatesContainer">
+                <!-- Generado dinámicamente según minorista o mayorista -->
+              </div>
+            </div>
+
+            <!-- Paso 3: Métodos de Pago Integrados -->
+            <div class="checkout-box">
+              <h3 class="checkout-step-title">
+                <span class="checkout-step-num">3</span>
+                Método de Pago Seguro
+              </h3>
+
+              <!-- Pestañas de Pago -->
+              <div class="payment-tabs-nav">
+                <button class="payment-tab-btn active" data-method="qr">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                  <span>CÓDIGO QR BANCARIO</span>
+                  <span style="font-size: 0.7rem; color: var(--brand-red-bright);">SIMPLE / INTEROPERABLE BOLIVIA</span>
+                </button>
+
+                <button class="payment-tab-btn" data-method="card">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                  <span>TARJETA DÉBITO / CRÉDITO</span>
+                  <span style="font-size: 0.7rem; color: var(--text-dim);">VISA & MASTERCARD BOLIVIA</span>
+                </button>
+              </div>
+
+              <!-- PANEL QR SIMPLE BOLIVIA -->
+              <div class="qr-payment-panel active" id="qrPaymentPanel">
+                <div class="qr-timer-badge">
+                  ⏱️ TIEMPO RESTANTE DEL QR: <span id="qrTimerDisplay">10:00</span>
+                </div>
+
+                <!-- Canvas donde se dibuja dinámicamente el código QR con branding Bolivia -->
+                <div class="qr-canvas-container">
+                  <canvas id="qrCanvas"></canvas>
+                </div>
+
+                <div style="margin-bottom: 1.25rem;">
+                  <div style="font-size: 0.85rem; color: var(--text-dim);">MONTO EXACTO A TRANSFERIR:</div>
+                  <div id="qrAmountLabel" style="font-family: var(--font-heading); font-size: 1.75rem; font-weight: 900; color: var(--brand-red-bright);">Bs. 0.00</div>
+                  <div style="font-size: 0.78rem; color: var(--text-muted); margin-top: 0.25rem;">
+                    Escanea desde cualquier app bancaria de Bolivia (GanaMóvil, BCP, BNB, Banco Unión, Mercantil, Fassil)
+                  </div>
+                </div>
+
+                <div class="qr-actions-box">
+                  <button class="btn-primary" id="downloadQrBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                    <span>Descargar Imagen QR (Para App Bancaria)</span>
+                  </button>
+
+                  <button class="btn-secondary" id="confirmQrBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    <span>He Realizado el Pago / Confirmar</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- PANEL TARJETAS (VISA / MASTERCARD) -->
+              <div class="card-payment-panel" id="cardPaymentPanel">
+                
+                <!-- Preview de Tarjeta Bancaria Interactiva -->
+                <div class="credit-card-preview">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <div class="card-chip"></div>
+                    <div id="cardBrandIcon" style="font-family: var(--font-heading); font-weight: 900; font-size: 1.2rem; color: #FFF;">
+                      CARD
+                    </div>
+                  </div>
+
+                  <div class="card-number-display" id="cardNumDisplay">
+                    •••• •••• •••• ••••
+                  </div>
+
+                  <div class="card-footer-meta">
+                    <div>
+                      <div style="font-size: 0.65rem; color: #AAA;">TITULAR DE LA TARJETA</div>
+                      <div class="card-holder-name" id="cardNameDisplay">NOMBRE DEL ATLETA</div>
+                    </div>
+                    <div>
+                      <div style="font-size: 0.65rem; color: #AAA;">EXPIRACIÓN</div>
+                      <div class="card-expiry-val" id="cardExpiryDisplay">MM/AA</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Formulario de Tarjeta -->
+                <div style="max-width: 440px; margin: 0 auto;">
+                  <div class="form-group">
+                    <label class="form-label">Número de Tarjeta (16 dígitos) *</label>
+                    <input type="text" id="cardNumInput" class="form-control" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label">Nombre y Apellido en la Tarjeta *</label>
+                    <input type="text" id="cardNameInput" class="form-control" placeholder="SEBASTIAN ROCA" required>
+                  </div>
+
+                  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div class="form-group">
+                      <label class="form-label">Vencimiento (MM/AA) *</label>
+                      <input type="text" id="cardExpiryInput" class="form-control" placeholder="08/28" maxlength="5" required>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label">Código CVC / CVV *</label>
+                      <input type="password" id="cardCvcInput" class="form-control" placeholder="•••" maxlength="4" required>
+                    </div>
+                  </div>
+
+                  <button class="btn-primary" id="payCardBtn" style="width: 100%; padding: 0.95rem; margin-top: 0.5rem;">
+                    <span id="payCardTotalLabel">Pagar Bs. 0.00</span>
+                  </button>
+
+                  <div style="text-align: center; margin-top: 1rem; font-size: 0.75rem; color: var(--text-dim);">
+                    🔒 Encriptación TLS 256-bit certificada • Compatible con Libélula, PagoFácil & Cybersource Bolivia
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Resumen del Pedido -->
+          <div>
+            <div class="order-summary-box">
+              <h3 style="font-size: 1.25rem; margin-bottom: 1.25rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border-glass);">
+                RESUMEN DE TU COMPRA
+              </h3>
+
+              <div class="order-items-scroll" id="orderSummaryItemsList">
+                <!-- Se llena con items del carrito -->
+              </div>
+
+              <div class="order-summary-row">
+                <span>Subtotal Productos:</span>
+                <span id="checkoutSubtotal" style="color: var(--text-pure); font-weight: 700;">Bs. 0.00</span>
+              </div>
+
+              <div class="order-summary-row">
+                <span>Tarifa de Envío:</span>
+                <span id="checkoutShipping" style="color: var(--brand-red-bright); font-weight: 700;">Bs. 15.00</span>
+              </div>
+
+              <div class="order-summary-row total-row">
+                <span>TOTAL A PAGAR:</span>
+                <span class="total-amount" id="checkoutTotal">Bs. 0.00</span>
+              </div>
+
+              <div style="background: rgba(230,25,25,0.08); border: 1px dashed rgba(230,25,25,0.3); border-radius: var(--radius-sm); padding: 0.75rem; margin-top: 1.25rem; font-size: 0.8rem; color: var(--text-muted);">
+                ⚡ <strong>Garantía Oficial Bolivia Fitness:</strong> Si tu producto presenta cualquier daño de precinto durante el transporte, te lo reemplazamos inmediatamente sin costo.
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECCIÓN 8 — BARRA DE CONFIANZA
+         ========================================================================== -->
+    <section class="trust-bar-section">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <div>
+            <h4 class="trust-title">100% PRODUCTOS ORIGINALES</h4>
+            <p class="trust-desc">Sellos de autenticidad, registro y control de lote garantizado.</p>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div class="trust-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          </div>
+          <div>
+            <h4 class="trust-title">ENVÍOS EN EL DÍA</h4>
+            <p class="trust-desc">Entrega en 2-4 hrs en Santa Cruz y 24-48 hrs a toda Bolivia.</p>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div class="trust-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+          </div>
+          <div>
+            <h4 class="trust-title">PAGOS SEGUROS CON QR</h4>
+            <p class="trust-desc">Código QR Simple Interoperable de cualquier banco y tarjetas.</p>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <div class="trust-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+          </div>
+          <div>
+            <h4 class="trust-title">ASESORÍA PERSONALIZADA</h4>
+            <p class="trust-desc">Atletas y expertos en nutrición deportiva vía WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      
+      <div class="footer-top-grid">
+        
+        <!-- Columna Marca -->
+        <div class="footer-brand-col">
+          <a href="#inicio" style="display: inline-flex; align-items: center; gap: 0.75rem; text-decoration: none; margin-bottom: 1.25rem;">
+            <img src="assets/images/logo.png" alt="Bolivia Fitness Logo" style="height: 52px; width: auto; object-fit: contain;">
+            <div class="header-logo-text">
+              <span class="logo-name-brand" style="font-size: 1.3rem;">BOLIVIA <span class="logo-name-red">FITNESS</span></span>
+              <span class="logo-tagline">OFICIAL • SANTA CRUZ</span>
+            </div>
+          </a>
+          <p>
+            Líderes en nutrición deportiva de alta gama, combos oficiales e indumentaria atlética en Bolivia. Elevamos el estándar físico de nuestra comunidad.
+          </p>
+          <div style="display: flex; gap: 0.75rem;">
+            <!-- Social Icons -->
+            <a href="https://instagram.com" target="_blank" class="action-btn" title="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="https://tiktok.com" target="_blank" class="action-btn" title="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" class="action-btn" title="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="https://wa.me/59178541234" target="_blank" class="action-btn" title="WhatsApp Oficial">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Enlaces Rápidos -->
+        <div>
+          <h4 class="footer-col-title">NAVEGACIÓN</h4>
+          <ul class="footer-links-list">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#seccion-combos">Combos Oficiales</a></li>
+            <li><a href="#seccion-suplementos">Proteínas & Creatinas</a></li>
+            <li><a href="#seccion-suplementos">Pre-entrenos & Quemadores</a></li>
+            <li><a href="#seccion-merch">Merchandising & Ropa</a></li>
+            <li><a href="#seccion-asesor">Test Fitness Express</a></li>
+          </ul>
+        </div>
+
+        <!-- Canal Mayoristas -->
+        <div>
+          <h4 class="footer-col-title">MAYORISTAS B2B</h4>
+          <ul class="footer-links-list">
+            <li><a href="#seccion-mayoristas">Ventas por Mayor Santa Cruz</a></li>
+            <li><a href="#seccion-mayoristas">Gimnasios y Tiendas</a></li>
+            <li><a href="#seccion-mayoristas">Despacho Provincias SCZ</a></li>
+            <li><a href="#seccion-mayoristas">Catálogo Mayorista PDF</a></li>
+            <li><a href="#seccion-mayoristas">Registro de Distribuidores</a></li>
+          </ul>
+        </div>
+
+        <!-- Contacto & Ubicación Santa Cruz -->
+        <div>
+          <h4 class="footer-col-title">SANTA CRUZ, BOLIVIA</h4>
+          <ul class="footer-links-list" style="color: var(--text-muted); font-size: 0.85rem;">
+            <li>📍 <strong>Showroom:</strong> Av. San Martín #450, Barrio Equipetrol</li>
+            <li>🏭 <strong>Centro Logístico:</strong> Parque Industrial Mz. 12</li>
+            <li>📱 <strong>WhatsApp:</strong> +591 7854-1234</li>
+            <li>⏰ <strong>Horarios:</strong> Lun a Sáb 08:30 - 20:00 / Dom 10:00 - 16:00</li>
+            <li>✉️ <strong>Email:</strong> contacto@boliviafitness.bo</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>
+          © 2026 Bolivia Fitness Oficial. Todos los derechos reservados. Santa Cruz de la Sierra, Bolivia.
+        </div>
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="#">Términos y Condiciones</a>
+          <a href="#">Política de Privacidad</a>
+          <a href="#">Garantía de Devolución</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       SLIDE-OVER CART DRAWER
+       ========================================================================== -->
+  <div class="cart-drawer-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <div style="display: flex; align-items: center; gap: 0.6rem;">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E61919" stroke-width="2.5"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+        <h3 style="font-size: 1.15rem; font-family: var(--font-heading);">TU CARRITO OFICIAL</h3>
+      </div>
+      <button class="action-btn" id="cartCloseBtn" style="width: 32px; height: 32px;">✕</button>
+    </div>
+
+    <!-- Barra de Envío Gratis -->
+    <div class="cart-free-shipping-progress">
+      <div class="cart-free-shipping-text" id="cartFreeShippingText">
+        Te faltan Bs. 350 para Envío Gratis en Santa Cruz
+      </div>
+      <div class="quiz-progress-track" style="height: 6px;">
+        <div class="quiz-progress-fill" id="cartFreeShippingBar" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <!-- Lista de Items en Carrito -->
+    <div class="cart-items-container" id="cartDrawerItems">
+      <!-- Items renderizados dinámicamente -->
+    </div>
+
+    <!-- Footer del Carrito -->
+    <div class="cart-drawer-footer">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem;">
+        <span style="font-size: 0.95rem; color: var(--text-muted);">Subtotal:</span>
+        <span id="cartDrawerSubtotal" style="font-family: var(--font-heading); font-size: 1.4rem; font-weight: 900; color: var(--brand-red-bright);">Bs. 0.00</span>
+      </div>
+
+      <button class="btn-primary" id="cartDrawerCheckoutBtn" style="width: 100%; padding: 0.95rem;">
+        Proceder al Pago & Envíos
+      </button>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       MODAL BUSCADOR PREDICTIVO
+       ========================================================================== -->
+  <div class="search-modal" id="searchModal">
+    <div class="search-box-card">
+      <div class="search-input-wrapper">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E61919" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" id="searchInput" placeholder="Buscar proteína, creatina, pre-entreno, combos..." autocomplete="off">
+        <button id="searchCloseBtn" style="color: var(--text-dim); font-size: 1.2rem;">✕</button>
+      </div>
+      <div class="search-results-list" id="searchResults">
+        <!-- Resultados predictivos dinámicos -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL DETALLE DE PRODUCTO CON 3 PESTAÑAS (FICHAS TÉCNICAS)
+       ========================================================================== -->
+  <div class="product-modal" id="productDetailModal">
+    <div class="product-modal-dialog">
+      <button class="modal-close-btn" id="productModalCloseBtn">✕</button>
+
+      <div class="modal-product-layout">
+        <div class="modal-product-gallery">
+          <img src="" id="modalProductImg" alt="Producto">
+          <div id="modalProductPrice" style="font-family: var(--font-heading); font-size: 1.7rem; font-weight: 900; color: var(--brand-red-bright); margin-top: 0.5rem;"></div>
+          <button class="btn-primary" id="modalAddCartBtn" style="width: 100%; margin-top: 1rem;">
+            + Agregar al Carrito
+          </button>
+        </div>
+
+        <div>
+          <h3 id="modalProductTitle" style="font-size: 1.5rem; margin-bottom: 0.35rem;">NOMBRE PRODUCTO</h3>
+          <p id="modalProductSubtitle" style="color: var(--text-dim); font-size: 0.88rem; margin-bottom: 1.25rem;"></p>
+
+          <!-- Pestañas del Modal -->
+          <div class="modal-tabs-nav">
+            <button class="modal-tab-btn active" data-tab="beneficios">Beneficios Principales</button>
+            <button class="modal-tab-btn" data-tab="uso">Modo de Uso</button>
+            <button class="modal-tab-btn" data-tab="nutricion">Tabla Nutricional</button>
+          </div>
+
+          <!-- Contenido Pestaña 1: Beneficios -->
+          <div class="modal-tab-pane active" id="modalTab_beneficios">
+            <ul id="modalBenefitsList" style="list-style: none;"></ul>
+          </div>
+
+          <!-- Contenido Pestaña 2: Modo de Uso -->
+          <div class="modal-tab-pane" id="modalTab_uso">
+            <div id="modalUsageText"></div>
+          </div>
+
+          <!-- Contenido Pestaña 3: Tabla Nutricional -->
+          <div class="modal-tab-pane" id="modalTab_nutricion">
+            <div id="modalNutritionPane"></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL GUÍA DE MEDIDAS DE INDUMENTARIA
+       ========================================================================== -->
+  <div class="size-guide-modal" id="sizeGuideModal">
+    <div class="size-guide-card">
+      <button class="modal-close-btn" id="sizeGuideCloseBtn">✕</button>
+      <div id="sizeGuideContent"></div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL CUENTA DE ATLETA
+       ========================================================================== -->
+  <div class="product-modal" id="userAccountModal">
+    <div class="product-modal-dialog" style="max-width: 480px;">
+      <button class="modal-close-btn" onclick="document.getElementById('userAccountModal').classList.remove('active')">✕</button>
+      
+      <div style="text-align: center; margin-bottom: 1.5rem;">
+        <div style="width: 58px; height: 58px; border-radius: 50%; background: rgba(230,25,25,0.15); border: 2px solid var(--brand-red); color: var(--brand-red-bright); display: flex; align-items: center; justify-content: center; margin: 0 auto 0.75rem;">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </div>
+        <h3 style="font-size: 1.35rem;">CLUB BOLIVIA FITNESS</h3>
+        <p style="font-size: 0.82rem; color: var(--text-dim);">Accede a descuentos exclusivos de atleta y seguimiento de pedidos</p>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 0.85rem;">
+        <input type="email" class="form-control" placeholder="Correo electrónico o WhatsApp">
+        <input type="password" class="form-control" placeholder="Contraseña">
+        <button class="btn-primary" style="width: 100%; padding: 0.85rem;" onclick="store.showToast('¡Sesión iniciada con éxito!'); document.getElementById('userAccountModal').classList.remove('active');">
+          Iniciar Sesión
+        </button>
+        <button class="btn-secondary" style="width: 100%; font-size: 0.85rem;" onclick="store.showToast('Redirigiendo a registro de atleta...'); document.getElementById('userAccountModal').classList.remove('active');">
+          Registrarme como Atleta BF
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL DE VIDEO CINEMA 4K
+       ========================================================================== -->
+  <div class="video-cinema-modal" id="videoCinemaModal">
+    <div class="video-cinema-dialog">
+      <button class="modal-close-btn" id="videoCinemaCloseBtn" aria-label="Cerrar Video">✕</button>
+      <div class="video-cinema-frame">
+        <video 
+          id="cinemaVideoElement" 
+          controls 
+          playsinline 
+          poster="assets/images/video_poster.svg"
+          style="width: 100%; height: 100%; object-fit: cover;"
+        >
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-athlete-working-out-with-heavy-ropes-in-the-gym-40112-large.mp4" type="video/mp4">
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-man-working-out-doing-bicep-curls-40116-large.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div style="padding: 1.5rem; background: #0E0E14; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; border-top: 1px solid rgba(230,25,25,0.3);">
+        <div>
+          <span class="status-pill red-glow" style="margin-bottom: 0.4rem; display: inline-block;">SPOT CINEMATOGRÁFICO 4K</span>
+          <h4 style="font-size: 1.25rem; font-family: var(--font-heading); margin-bottom: 0.2rem;">BOLIVIA FITNESS — MÁXIMO RENDIMIENTO</h4>
+          <p style="font-size: 0.85rem; color: var(--text-dim);">Grabado con atletas profesionales en Santa Cruz de la Sierra. Suplementación 100% garantizada.</p>
+        </div>
+        <div style="display: flex; gap: 0.75rem;">
+          <a href="#seccion-combos" class="btn-primary" onclick="document.getElementById('videoCinemaModal').classList.remove('active'); document.getElementById('cinemaVideoElement').pause();">
+            Explorar Combos del Video
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contenedor de Toasts -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Scripts Modulares -->
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/checkout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
