@@ -71,16 +71,16 @@
   </header>
 
   <!-- Menú Drawer Mobile -->
-  <div id="mobileNavDrawer" style="display: none; position: fixed; inset: 74px 0 0 0; background: rgba(7, 7, 9, 0.98); backdrop-filter: blur(20px); z-index: 99; padding: 2rem 1.5rem; flex-direction: column; gap: 1.5rem;">
-    <a href="#inicio" class="nav-link" style="font-size: 1.1rem;">Inicio</a>
-    <a href="#seccion-suplementos" class="nav-link" style="font-size: 1.1rem;">Suplementos</a>
-    <a href="#seccion-combos" class="nav-link" style="font-size: 1.1rem;">Combos Oficiales</a>
-    <a href="#seccion-merch" class="nav-link" style="font-size: 1.1rem;">Merchandising</a>
-    <a href="#seccion-asesor" class="nav-link" style="font-size: 1.1rem;">Asesoría (Test)</a>
-    <a href="#seccion-mayoristas" class="nav-link highlight" style="font-size: 1.1rem; color: var(--brand-red-bright);">Mayoristas Santa Cruz</a>
-    <div style="margin-top: auto; padding-top: 1.5rem; border-top: 1px solid var(--border-glass);">
+  <div id="mobileNavDrawer" class="mobile-nav-drawer">
+    <a href="#inicio" class="nav-link mobile-nav-link">Inicio</a>
+    <a href="#seccion-suplementos" class="nav-link mobile-nav-link">Suplementos</a>
+    <a href="#seccion-combos" class="nav-link mobile-nav-link">Combos Oficiales</a>
+    <a href="#seccion-merch" class="nav-link mobile-nav-link">Merchandising</a>
+    <a href="#seccion-asesor" class="nav-link mobile-nav-link">Asesoría (Test)</a>
+    <a href="#seccion-mayoristas" class="nav-link highlight mobile-nav-link">Mayoristas Santa Cruz</a>
+    <div class="mobile-nav-footer">
       <button class="btn-primary" style="width: 100%;" onclick="store.openCart(); document.getElementById('mobileNavDrawer').classList.remove('active');">
-        Ver Carrito (<span class="cart-count-badge">0</span>)
+        Ver Carrito (<span class="cart-count-inline">0</span>)
       </button>
     </div>
   </div>
@@ -348,10 +348,10 @@
                 
                 <p id="quizResultRationale" style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.55; margin-bottom: 1.25rem;"></p>
 
-                <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
-                  <div id="quizResultPrice" style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 900; color: var(--brand-red-bright);"></div>
+                <div class="quiz-result-footer">
+                  <div id="quizResultPrice" class="quiz-result-price"></div>
                   
-                  <div style="display: flex; gap: 0.75rem;">
+                  <div class="quiz-result-actions">
                     <button class="btn-primary" id="quizAddPackBtn">
                       + Añadir Pack al Carrito
                     </button>
@@ -466,7 +466,7 @@
               DISTRIBUIDORES Y GIMNASIOS — EXCLUSIVO SANTA CRUZ, BOLIVIA
             </div>
 
-            <h2 style="font-size: 2.4rem; line-height: 1.15; margin-bottom: 1.25rem;">
+            <h2 class="wholesale-title">
               HAZ CRECER TU TIENDA O GIMNASIO CON <span style="color: var(--brand-red-bright);">PRECIOS DIRECTOS DE FÁBRICA</span>
             </h2>
 
@@ -510,9 +510,9 @@
 
             <!-- WhatsApp Direct B2B button -->
             <div style="margin-top: 2rem;">
-              <a href="https://wa.me/59178541234?text=Hola%20Bolivia%20Fitness!%20Tengo%20un%20gimnasio/tienda%20en%20Santa%20Cruz%20y%20deseo%20comprar%20al%20por%20mayor." target="_blank" class="btn-primary" style="padding: 1rem 2rem;">
+              <a href="https://wa.me/59178541234?text=Hola%20Bolivia%20Fitness!%20Tengo%20un%20gimnasio/tienda%20en%20Santa%20Cruz%20y%20deseo%20comprar%20al%20por%20mayor." target="_blank" class="btn-primary wholesale-whatsapp-btn">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
-                Contactar Asesor B2B Santa Cruz por WhatsApp
+                <span>Contactar Asesor B2B Santa Cruz por WhatsApp</span>
               </a>
             </div>
           </div>
@@ -602,18 +602,18 @@
               </h3>
 
               <!-- Modalidad de Compra (Minorista vs Mayorista Santa Cruz) -->
-              <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem; background: rgba(255,255,255,0.03); padding: 0.75rem; border-radius: var(--radius-md); border: 1px solid var(--border-glass);">
-                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; color: var(--text-pure); font-size: 0.9rem;">
+              <div class="client-type-selector">
+                <label class="client-type-option" style="color: var(--text-pure);">
                   <input type="radio" name="clientType" value="retail" checked>
                   <strong>Atleta / Minorista</strong>
                 </label>
-                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; color: var(--brand-red-bright); font-size: 0.9rem;">
+                <label class="client-type-option" style="color: var(--brand-red-bright);">
                   <input type="radio" name="clientType" value="wholesale">
                   <strong>Mayorista (Exclusivo Santa Cruz)</strong>
                 </label>
               </div>
 
-              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div class="form-grid-2">
                 <div class="form-group">
                   <label class="form-label">Nombre y Apellidos *</label>
                   <input type="text" class="form-control" placeholder="Ej. Sebastián Roca" required>
@@ -624,7 +624,7 @@
                 </div>
               </div>
 
-              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div class="form-grid-2">
                 <div class="form-group">
                   <label class="form-label">CI o NIT (Para Factura)</label>
                   <input type="text" class="form-control" placeholder="Ej. 8492019 SCZ">
@@ -747,7 +747,7 @@
                     <input type="text" id="cardNameInput" class="form-control" placeholder="SEBASTIAN ROCA" required>
                   </div>
 
-                  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                  <div class="form-grid-2">
                     <div class="form-group">
                       <label class="form-label">Vencimiento (MM/AA) *</label>
                       <input type="text" id="cardExpiryInput" class="form-control" placeholder="08/28" maxlength="5" required>
@@ -938,7 +938,7 @@
         <div>
           © 2026 Bolivia Fitness Oficial. Todos los derechos reservados. Santa Cruz de la Sierra, Bolivia.
         </div>
-        <div style="display: flex; gap: 1.5rem;">
+        <div class="footer-legal-links">
           <a href="#">Términos y Condiciones</a>
           <a href="#">Política de Privacidad</a>
           <a href="#">Garantía de Devolución</a>
@@ -1108,7 +1108,7 @@
           <source src="https://assets.mixkit.co/videos/preview/mixkit-man-working-out-doing-bicep-curls-40116-large.mp4" type="video/mp4">
         </video>
       </div>
-      <div style="padding: 1.5rem; background: #0E0E14; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; border-top: 1px solid rgba(230,25,25,0.3);">
+      <div class="cinema-modal-footer">
         <div>
           <span class="status-pill red-glow" style="margin-bottom: 0.4rem; display: inline-block;">SPOT CINEMATOGRÁFICO 4K</span>
           <h4 style="font-size: 1.25rem; font-family: var(--font-heading); margin-bottom: 0.2rem;">BOLIVIA FITNESS — MÁXIMO RENDIMIENTO</h4>
