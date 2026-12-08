@@ -461,15 +461,17 @@ document.addEventListener('DOMContentLoaded', () => {
       }).join('');
 
       nutritionPane.innerHTML = `
-        <table class="nutrition-table">
-          <thead>
-            <tr>
-              <th>Componente</th>
-              <th>Cantidad</th>
-            </tr>
-          </thead>
-          <tbody>${rows}</tbody>
-        </table>
+        <div class="table-responsive">
+          <table class="nutrition-table">
+            <thead>
+              <tr>
+                <th>Componente</th>
+                <th>Cantidad</th>
+              </tr>
+            </thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
       `;
     } else {
       nutritionPane.innerHTML = `<p style="padding: 1rem 0; color: var(--text-dim);">Información técnica disponible en la etiqueta oficial del producto.</p>`;
@@ -501,14 +503,16 @@ document.addEventListener('DOMContentLoaded', () => {
         Prendas confeccionadas con corte atlético. Si prefieres un ajuste más holgado, te recomendamos pedir una talla superior.
       </p>
 
-      <table class="nutrition-table">
-        <thead>
-          <tr>${headers.map(h => `<th>${h}</th>`).join('')}</tr>
-        </thead>
-        <tbody>
-          ${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}
-        </tbody>
-      </table>
+      <div class="table-responsive">
+        <table class="nutrition-table">
+          <thead>
+            <tr>${headers.map(h => `<th>${h}</th>`).join('')}</tr>
+          </thead>
+          <tbody>
+            ${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
     `;
 
     modal.classList.add('active');
@@ -560,6 +564,9 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.cart-count-badge').forEach(badge => {
       badge.textContent = count;
       badge.style.display = count > 0 ? 'flex' : 'none';
+    });
+    document.querySelectorAll('.cart-count-inline').forEach(span => {
+      span.textContent = count;
     });
   }
 
